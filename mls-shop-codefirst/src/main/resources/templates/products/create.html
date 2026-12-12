@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Create product')}"></head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<main>
+    <h1>Create</h1>
+    <h3>Product</h3>
+
+    <form th:action="@{/products/create}" th:object="${productForm}" method="post">
+        <div th:replace="~{products/_form :: fields}"></div>
+        <div class="field">
+            <span></span>
+            <span><button type="submit">Create</button></span>
+            <span></span>
+        </div>
+    </form>
+
+    <p><a th:href="@{/products}">Back to List</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="fields">
+
+    <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" th:field="*{name}">
+        <span class="error" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></span>
+    </div>
+
+    <div class="field">
+        <label for="brand">Brand</label>
+        <input type="text" id="brand" th:field="*{brand}">
+        <span class="error" th:if="${#fields.hasErrors('brand')}" th:errors="*{brand}"></span>
+    </div>
+
+    <div class="field">
+        <label for="sku">Reference</label>
+        <input type="text" id="sku" th:field="*{sku}">
+        <span class="error" th:if="${#fields.hasErrors('sku')}" th:errors="*{sku}"></span>
+    </div>
+
+    <div class="field">
+        <label for="material">Material</label>
+        <input type="text" id="material" th:field="*{material}">
+        <span class="error" th:if="${#fields.hasErrors('material')}" th:errors="*{material}"></span>
+    </div>
+
+    <div class="field">
+        <label for="price">Price</label>
+        <input type="text" id="price" th:field="*{price}">
+        <span class="error" th:if="${#fields.hasErrors('price')}" th:errors="*{price}"></span>
+    </div>
+
+    <div class="field">
+        <label for="categoryId">Category</label>
+        <select id="categoryId" th:field="*{categoryId}">
+            <option value="">Select a category</option>
+            <option th:each="c : ${categories}" th:value="${c.id}" th:text="${c.name}"></option>
+        </select>
+        <span class="error" th:if="${#fields.hasErrors('categoryId')}" th:errors="*{categoryId}"></span>
+    </div>
+
+    <div class="field">
+        <label for="active">Visible</label>
+        <input type="checkbox" id="active" th:field="*{active}">
+        <span></span>
+    </div>
+
+</div>
+</body>
+</html>

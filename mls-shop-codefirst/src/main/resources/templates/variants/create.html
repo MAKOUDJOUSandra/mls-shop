@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Create variant')}"></head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<main>
+    <h1>Create</h1>
+    <h3>Product variant</h3>
+
+    <form th:action="@{/variants/create}" th:object="${variantForm}" method="post">
+
+        <div class="field">
+            <label for="productId">Product</label>
+            <select id="productId" th:field="*{productId}">
+                <option value="">Select a product</option>
+                <option th:each="p : ${products}" th:value="${p.id}" th:text="${p.name}"></option>
+            </select>
+            <span class="error" th:if="${#fields.hasErrors('productId')}" th:errors="*{productId}"></span>
+        </div>
+
+        <div class="field">
+            <label for="size">Size</label>
+            <input type="text" id="size" th:field="*{size}">
+            <span class="error" th:if="${#fields.hasErrors('size')}" th:errors="*{size}"></span>
+        </div>
+
+        <div class="field">
+            <label for="color">Color</label>
+            <input type="text" id="color" th:field="*{color}">
+            <span class="error" th:if="${#fields.hasErrors('color')}" th:errors="*{color}"></span>
+        </div>
+
+        <div class="field">
+            <label for="stock">Stock</label>
+            <input type="text" id="stock" th:field="*{stock}">
+            <span class="error" th:if="${#fields.hasErrors('stock')}" th:errors="*{stock}"></span>
+        </div>
+
+        <div class="field">
+            <span></span>
+            <span><button type="submit">Create</button></span>
+            <span></span>
+        </div>
+    </form>
+
+    <p><a th:href="@{/variants}">Back to List</a></p>
+</main>
+</body>
+</html>

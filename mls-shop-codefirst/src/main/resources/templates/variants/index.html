@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Variants')}"></head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<main>
+    <h1>Index</h1>
+    <h3>Product variants</h3>
+
+    <p class="message" th:if="${message}" th:text="${message}"></p>
+
+    <p><a th:href="@{/variants/create}">Create New</a></p>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Product</th>
+            <th>Size</th>
+            <th>Color</th>
+            <th>Stock</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="v : ${variants}">
+            <td th:text="${v.productName}">Product</td>
+            <td th:text="${v.size}">Size</td>
+            <td th:text="${v.color}">Color</td>
+            <td th:text="${v.stock}">0</td>
+        </tr>
+        <tr th:if="${#lists.isEmpty(variants)}">
+            <td colspan="4">No variants yet.</td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+.site-header { background: #212529; padding: 14px 40px; }
+.site-header a { color: #fff; text-decoration: none; margin-right: 24px; }
+.site-header .brand { font-weight: bold; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 20px; }
+h1 { font-weight: normal; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #ddd; }
+th { border-bottom: 2px solid #999; }
+a { color: #0d6efd; text-decoration: none; }
+a:hover { text-decoration: underline; }
+dl { display: grid; grid-template-columns: 180px 1fr; gap: 8px 16px; max-width: 600px; }
+dt { font-weight: bold; text-align: right; }
+dd { margin: 0; }
+form .field { display: grid; grid-template-columns: 180px 320px 1fr; align-items: center; gap: 8px 16px; margin-bottom: 14px; }
+form label { font-weight: bold; text-align: right; }
+form input[type=text], form select { padding: 6px 8px; border: 1px solid #ccc; border-radius: 4px; width: 100%; box-sizing: border-box; }
+button { padding: 6px 18px; border: 1px solid #aaa; background: #f8f9fa; border-radius: 4px; cursor: pointer; }
+.error { color: #b00020; font-size: 0.9em; }
+.message { background: #d1e7dd; color: #0f5132; padding: 8px 12px; border-radius: 4px; max-width: 600px; }

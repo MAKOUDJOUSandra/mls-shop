@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Products')}"></head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<main>
+    <h1>Index</h1>
+    <p><a th:href="@{/products/create}">Create New</a></p>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Brand</th>
+            <th>Reference</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Visible</th>
+            <th></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="p : ${products}">
+            <td th:text="${p.name}">Name</td>
+            <td th:text="${p.brand}">Brand</td>
+            <td th:text="${p.sku}">Reference</td>
+            <td th:text="${#numbers.formatDecimal(p.price, 1, 2, 'POINT')}">0.00</td>
+            <td th:text="${p.categoryName}">Category</td>
+            <td th:text="${p.active} ? 'Yes' : 'No'">Yes</td>
+            <td>
+                <a th:href="@{/products/{id}/edit(id=${p.id})}">Edit</a> |
+                <a th:href="@{/products/{id}(id=${p.id})}">Details</a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+.site-header { background: #212529; padding: 14px 40px; }
+.site-header a { color: #fff; text-decoration: none; margin-right: 24px; }
+.site-header .brand { color: #fff; font-weight: bold; margin-right: 24px; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 20px; }
+h1 { font-weight: normal; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #ddd; }
+th { border-bottom: 2px solid #999; }
+a { color: #0d6efd; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.error { color: #b00020; }
+.site-header a { color: #fff; }
+form .field { display: grid; grid-template-columns: 180px 320px 1fr; align-items: center; gap: 8px 16px; margin-bottom: 14px; }
+form label { font-weight: bold; text-align: right; }
+form input[type=text], form select { padding: 6px 8px; border: 1px solid #ccc; border-radius: 4px; width: 100%; box-sizing: border-box; }
+button { padding: 6px 18px; border: 1px solid #aaa; background: #f8f9fa; border-radius: 4px; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: wait; }
+.message { background: #d1e7dd; color: #0f5132; padding: 8px 12px; border-radius: 4px; max-width: 600px; }
+tr.inactive td { color: #888; }
+.link-button { background: none; border: none; padding: 0; color: #0d6efd; font: inherit; cursor: pointer; }
+.link-button:hover { text-decoration: underline; background: none; }
+.site-header { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.site-header a, .site-header .brand { margin-right: 0; }
+.site-header .spacer { flex: 1; }
+.site-header .customer { color: #fff; font-size: 14px; }
+.site-header .customer select { margin-left: 6px; padding: 3px 6px; }
+.site-header .admin-links { color: #adb5bd; font-size: 13px; display: flex; gap: 12px; align-items: center; }
+.site-header .admin-links a { color: #adb5bd; }
+
+.pills { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 20px; }
+.pill { padding: 5px 14px; border: 1px solid #ccc; border-radius: 16px; background: #fff; cursor: pointer; }
+.pill.active { background: #212529; color: #fff; border-color: #212529; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 14px 16px; }
+.card h3 { margin: 0 0 6px; font-size: 17px; }
+.muted { color: #6c757d; font-size: 14px; margin: 2px 0; }
+.card .price { font-size: 18px; font-weight: bold; margin: 10px 0; }
+
+.product-page { max-width: 560px; }
+.product-page .price { font-size: 22px; font-weight: bold; margin: 8px 0 16px; }
+.buy-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 12px 0; }
+.buy-row select, .buy-row input { padding: 6px 8px; border: 1px solid #ccc; border-radius: 4px; }
+.buy-row input { width: 70px; }
+
+.qty { display: inline-flex; align-items: center; gap: 8px; }
+.qty button { padding: 2px 10px; }
+.right { text-align: right; }
+.promo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 14px 0; }
+.promo input { padding: 6px 8px; border: 1px solid #ccc; border-radius: 4px; }
+.summary { max-width: 440px; margin: 20px 0 20px auto; }
+.summary div { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #eee; }
+.summary .discount { color: #0f5132; }
+.summary .total { font-weight: bold; font-size: 18px; border-bottom: 2px solid #999; }
+.actions { display: flex; gap: 14px; justify-content: flex-end; align-items: center; }
+button.primary { background: #0d6efd; color: #fff; border-color: #0d6efd; }
+.order { border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+.order h3 { margin: 0 0 8px; font-size: 16px; }
+.site-header .session { color: #fff; font-size: 14px; display: flex; gap: 10px; align-items: center; }
+.link-button.on-dark { color: #fff; text-decoration: underline; }
+
+.login-box { max-width: 380px; }
+.login-box label { display: block; font-weight: bold; margin: 14px 0 6px; }
+.login-box input { width: 100%; padding: 7px 9px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+.login-box button { margin-top: 14px; }
+
+.reviews { margin-top: 32px; border-top: 1px solid #ddd; padding-top: 8px; }
+.reviews h2 { font-size: 20px; font-weight: normal; }
+.review { padding: 10px 0; border-bottom: 1px solid #eee; }
+.review p { margin: 6px 0 0; }
+.stars { color: #e6a700; letter-spacing: 1px; }

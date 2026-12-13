@@ -37,10 +37,16 @@ Clothing e-commerce web application, built step by step for the PPAW course
 The sign-in is a demonstration: an e-mail address is enough, there is no password.
 It is NOT real security: the API is not protected and the roles are only checked in the
 React application. Customers and an administrator are created by the migrations
-(for example `lucas.dupont@example.com` is a customer).
+(for example `lucas.dupont@example.com` is a customer, and `admin@mlsshop.test` is the administrator).
+
+## Documentation
+
+The full project documentation (design, implementation, use) is in the [`docs/`](docs/) folder:
+
+- [Documentation (French, PDF)](docs/documentation_projet_PPAW_FR.pdf)
+- [Documentation (English, PDF)](docs/project_documentation_PPAW_EN.pdf)
 
 ## Notes
 
 - The lab test harnesses (`console` package) and the object lifetime demo (`demo` package)
   are disabled by default. Each one is enabled with a property such as `app.cart-test=true`.
-- Full project documentation: see the `docs/` folder (coming soon).

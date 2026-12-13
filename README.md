@@ -43,8 +43,8 @@ React application. Customers and an administrator are created by the migrations
 
 The full project documentation (design, implementation, use) is in the [`docs/`](docs/) folder:
 
-- [Documentation (French, PDF)](docs/documentation_projet_PPAW_FR.pdf)
-- [Documentation (English, PDF)](docs/project_documentation_PPAW_EN.pdf)
+- [Documentation (French, PDF)](docs/documentation_projet_MLS_Shop_FR.pdf)
+- [Documentation (English, PDF)](docs/project_documentation_MLS_Shop_EN.pdf)
 
 ## Notes
 

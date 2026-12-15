@@ -10,6 +10,9 @@ public final class MessagingNames {
     public static final String DEAD_LETTER_EXCHANGE = "commands.dlx";
     public static final String EMAIL_DEAD_LETTER_QUEUE = "commands.email.dlq";
 
+    /** fanout exchange where the events of the orders are copied for every instance. */
+    public static final String ORDER_EVENTS_EXCHANGE = "events.orders";
+
     private MessagingNames() {
     }
 }

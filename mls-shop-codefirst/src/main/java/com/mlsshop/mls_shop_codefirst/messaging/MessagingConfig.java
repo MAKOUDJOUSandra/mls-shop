@@ -15,6 +15,9 @@ import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.amqp.core.AnonymousQueue;
+import org.springframework.amqp.core.Base64UrlNamingStrategy;
+import org.springframework.amqp.core.FanoutExchange;
 
 /** RabbitMQ objects. Only active with app.messaging.enabled=true. */
 @Configuration
@@ -54,6 +57,23 @@ public class MessagingConfig {
                 .deadLetterExchange(MessagingNames.DEAD_LETTER_EXCHANGE)
                 .deadLetterRoutingKey(MessagingNames.EMAIL_QUEUE)
                 .build();
+    }
+
+    /** fanout = every queue bound to this exchange receives a copy of each event. */
+    @Bean
+    public FanoutExchange orderEventsExchange() {
+        return new FanoutExchange(MessagingNames.ORDER_EVENTS_EXCHANGE);
+    }
+
+    /** One queue PER INSTANCE: exclusive, auto-delete, random name. It disappears when the instance stops. */
+    @Bean
+    public Queue orderEventsQueue() {
+        return new AnonymousQueue(new Base64UrlNamingStrategy("cache."));
+    }
+
+    @Bean
+    public Binding orderEventsBinding() {
+        return BindingBuilder.bind(orderEventsQueue()).to(orderEventsExchange());
     }
 
     /** Opens a first connection at start-up so the queues exist at once; the app starts even if RabbitMQ is down. */
